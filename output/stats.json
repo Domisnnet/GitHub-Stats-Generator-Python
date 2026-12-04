@@ -1,7 +1,7 @@
 {
   "username": "Domisnnet",
   "total_repos": 50,
-  "total_commits_year": 1275,
+  "total_commits_year": 492,
   "total_stars": 57,
   "public_repos_api": 50,
   "top_languages": {
@@ -9,10 +9,10 @@
     "TypeScript": 7,
     "JavaScript": 6,
     "CSS": 6,
-    "Python": 4,
+    "Python": 5,
     "Vue": 4,
-    "Jupyter Notebook": 3,
+    "Jupyter Notebook": 2,
     "SCSS": 2
   },
-  "last_updated": "2026-12-03T02:35:16.469893"
+  "last_updated": "2026-12-04T04:44:46.599957"
 }
