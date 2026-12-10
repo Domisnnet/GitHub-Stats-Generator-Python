@@ -46,7 +46,7 @@
 
 > Clique na imagem abaixo para abrir o Dashboard ao vivo:
 
-<div align="center">
+<div align="left">
   <a href=
     "https://us-central1-github-stats-68157678-42e04.cloudfunctions.net/statsSvg?username=Domisnnet&theme=tokyonight" target="_blank"
   >
