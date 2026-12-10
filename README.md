@@ -50,7 +50,7 @@
   <a href=
     "https://us-central1-github-stats-68157678-42e04.cloudfunctions.net/statsSvg?username=Domisnnet&theme=tokyonight" target="_blank"
   >
-    <img src="assets/imagens/botão.webp" width="100%" alt="Dashboard Animado" />
+    <img src="assets/imagens/botão.webp" height="70" alt="Botão Acessar" />
   </a>
 </div>
 
@@ -108,7 +108,7 @@ on:
 | **04** | Módulo `plot_theme.py` renderiza o dashboard com `Matplotlib` |
 | **05** | Sistema faz auto-commit da nova imagem no repositório |
 
-> Sem atualização manual. Sem refresh. Sem intervenção humana. É Cron + API + render + auto-commit.
+> Sem Atualização Manual. Sem Refresh. Sem Intervenção Humana. É `Cron` + `API` + `Render` + `auto-commit.`
 
 <h3>Por que <code>GitHub Actions</code> e não Execução Manual ❓</h3>
 
@@ -122,18 +122,18 @@ on:
 
 | Fase   | Ação     | Link / Comando |
 | :----: | :------- | :------------- |
-| **01** | **Fork** | [[Fork](https://img.shields.io/badge/-Fazer%20Fork-blue?style=flat-square&logo=github)](https://github.com/Domisnnet/GitHub-Stats-Generator-Python/fork) |
+| **01** | **Fork** | [![Fork](https://img.shields.io/badge/-Fazer%20Fork-blue?style=flat-square&logo=github)](https://github.com/Domisnnet/GitHub-Stats-Generator-Python/fork) |
 | **02** | **Branch** | `git checkout -b feature/novo-grafico` |
 | **03** | **Commit** | `git commit -m 'feat: add gráfico de estrelas'` |
 | **04** | **Push** | `git push origin feature/novo-grafico` |
-| **05** | **PR** | [[Abrir PR](https://img.shields.io/badge/-Abrir%20PR-green?style=flat-square&logo=git)](https://github.com/Domisnnet/GitHub-Stats-Generator-Python/compare) |
+| **05** | **PR** | [![Abrir PR](https://img.shields.io/badge/-Abrir%20PR-green?style=flat-square&logo=git)](https://github.com/Domisnnet/GitHub-Stats-Generator-Python/compare) |
 
 <h3>🐛 Encontrou um problema ❓</h3>
 
 > Se algo não estiver funcionando como esperado, não hesite em abrir um Chamado:
 
-[[Issues Abertas](https://img.shields.io/github/issues/Domisnnet/GitHub-Stats-Generator-Python?style=flat-square&color=red&logo=github)](https://github.com/Domisnnet/GitHub-Stats-Generator-Python/issues)
-[[Report Bug](https://img.shields.io/badge/Reportar-Erro-critical?style=flat-square&logo=github)](https://github.com/Domisnnet/GitHub-Stats-Generator-Python/issues/new)
+[![Issues Abertas](https://img.shields.io/github/issues/Domisnnet/GitHub-Stats-Generator-Python?style=flat-square&color=red&logo=github)](https://github.com/Domisnnet/GitHub-Stats-Generator-Python/issues)
+[![Report Bug](https://img.shields.io/badge/Reportar-Erro-critical?style=flat-square&logo=github)](https://github.com/Domisnnet/GitHub-Stats-Generator-Python/issues/new)
 
 
 ---
