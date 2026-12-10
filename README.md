@@ -46,7 +46,7 @@
 
 > Clique na imagem abaixo para abrir o Dashboard ao vivo:
 
-<div align="left">
+<div align="center">
   <a href=
     "https://us-central1-github-stats-68157678-42e04.cloudfunctions.net/statsSvg?username=Domisnnet&theme=tokyonight" target="_blank"
   >
@@ -198,7 +198,7 @@ on:
 
 <h2 id="licenca">11. 📄 Licença:</h2>
 
-Este Projeto está Licenciado sob a:  &nbsp;[Licença MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square) &nbsp; e também é: `Open Source.`
+Este Projeto está Licenciado sob a:  &nbsp;![Licença MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square) &nbsp; e também é: `Open Source.`
 
 
 ---
