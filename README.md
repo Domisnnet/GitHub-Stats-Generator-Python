@@ -77,7 +77,7 @@
 
 <h3> 📐 Design de Dashboard via Código:</h3>
 
-> Diferente de ferramentas prontas, este projeto utiliza o `Matplotlib` de forma avançada. O módulo `plot_theme.py` aplica patches de bordas arredondadas (`FancyBboxPatch`) e gradientes verticais, criando uma estética de aplicação Desktop Premium em uma Imagem Estática.
+> Diferente de ferramentas prontas, este projeto utiliza o `Matplotlib` de forma avançada. O módulo `plot_theme.py` aplica patches de bordas arredondadas `FancyBboxPatch` e gradientes verticais, criando uma estética de aplicação Desktop Premium em uma Imagem Estática.
 
 <h3> 🔐 Segurança com .env:</h3>
 
